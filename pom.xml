@@ -38,7 +38,7 @@
         <jacoco.line.minimum>0.80</jacoco.line.minimum>
         <jacoco.branch.minimum>0.60</jacoco.branch.minimum>
         <java.version>21</java.version>
-        <spring-cloud.version>2025.1.4</spring-cloud.version>
+        <spring-cloud.version>2026.0.0</spring-cloud.version>
         <springdoc.version>3.2.0</springdoc.version>
         <!-- SQL spans (JDBC observations); not managed by Spring Boot -->
         <datasource-micrometer.version>2.3.0</datasource-micrometer.version>
